@@ -1,0 +1,22 @@
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.log
+.env*
+build/
+dist/
+*.egg-info/
+
+# Local agent/editor state
+.codex/
+.agents/
+.idea/
+.vscode/
+
+# Hardware captures may reveal home layouts or device identifiers
+captures/
+rosbags/
+private_maps/
+*.mcap
+*.db3
+*.bag

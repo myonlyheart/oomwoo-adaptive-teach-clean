@@ -1,0 +1,16 @@
+AdaptiveTeachClean-Hybrid
+Copyright 2026 AdaptiveTeachClean-Hybrid contributors
+
+This project contains an independently packaged and modified implementation of
+coverage-planning concepts used by the OOMWOO project and its
+oomwoo-ros2-tools coverage planner:
+
+  https://github.com/makerspet/oomwoo
+  https://github.com/makerspet/oomwoo-ros2-tools
+
+The referenced upstream work is licensed under the Apache License, Version 2.0,
+and includes work copyright 2026 Jayadev Rana. This derivative adds taught-zone
+validation, obstacle evidence, dynamic-obstacle denominator preservation,
+post-clean inspection demand maps, bounded multi-pass recleaning, a fair
+comparison harness, tests, and integration documentation.
+

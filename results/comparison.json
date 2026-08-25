@@ -1,0 +1,180 @@
+{
+  "methodology": {
+    "route_ab": "Both planners receive the same independent target mask, map, start, footprint, overlap, and navigation model.",
+    "fixed_denominator": true,
+    "teach_motion_counted_as_cleaning": false,
+    "synthetic_only": true
+  },
+  "route_metrics": [
+    {
+      "scenario": "S0_open_rectangle",
+      "algorithm": "baseline_map_bcd",
+      "coverage_ratio": 1.0,
+      "outside_zone_ratio": 0.0,
+      "path_length_m": 33.0,
+      "area_efficiency": 0.6736363636363638,
+      "revisit_ratio": 0.004538577912254205,
+      "planning_ms": 5.77789999806555,
+      "unresolved_ratio": 0.0,
+      "false_excluded_ratio": 0.0,
+      "safe": true,
+      "score": 91.77283042222528
+    },
+    {
+      "scenario": "S0_open_rectangle",
+      "algorithm": "adaptive_teach_bcd",
+      "coverage_ratio": 1.0,
+      "outside_zone_ratio": 0.0,
+      "path_length_m": 33.0,
+      "area_efficiency": 0.6736363636363638,
+      "revisit_ratio": 0.004538577912254205,
+      "planning_ms": 6.972700000915211,
+      "unresolved_ratio": 0.0,
+      "false_excluded_ratio": 0.0,
+      "safe": true,
+      "score": 91.77283042222528
+    },
+    {
+      "scenario": "S1_concave_L_zone",
+      "algorithm": "baseline_map_bcd",
+      "coverage_ratio": 1.0,
+      "outside_zone_ratio": 0.0,
+      "path_length_m": 21.1,
+      "area_efficiency": 0.6786729857819905,
+      "revisit_ratio": 0.007092198581560294,
+      "planning_ms": 3.542600003129337,
+      "unresolved_ratio": 0.0,
+      "false_excluded_ratio": 0.0,
+      "safe": true,
+      "score": 91.86044166582636
+    },
+    {
+      "scenario": "S1_concave_L_zone",
+      "algorithm": "adaptive_teach_bcd",
+      "coverage_ratio": 1.0,
+      "outside_zone_ratio": 0.0,
+      "path_length_m": 21.1,
+      "area_efficiency": 0.6786729857819905,
+      "revisit_ratio": 0.007092198581560294,
+      "planning_ms": 4.675000003771856,
+      "unresolved_ratio": 0.0,
+      "false_excluded_ratio": 0.0,
+      "safe": true,
+      "score": 91.86044166582636
+    },
+    {
+      "scenario": "S2_furniture_cells",
+      "algorithm": "baseline_map_bcd",
+      "coverage_ratio": 1.0,
+      "outside_zone_ratio": 0.0,
+      "path_length_m": 46.5,
+      "area_efficiency": 0.37591397849462377,
+      "revisit_ratio": 0.08915145005370573,
+      "planning_ms": 20.248399996489752,
+      "unresolved_ratio": 0.0,
+      "false_excluded_ratio": 0.0,
+      "safe": true,
+      "score": 83.06057771156001
+    },
+    {
+      "scenario": "S2_furniture_cells",
+      "algorithm": "adaptive_teach_bcd",
+      "coverage_ratio": 1.0,
+      "outside_zone_ratio": 0.0,
+      "path_length_m": 46.5,
+      "area_efficiency": 0.37591397849462377,
+      "revisit_ratio": 0.08915145005370573,
+      "planning_ms": 21.721299999626353,
+      "unresolved_ratio": 0.0,
+      "false_excluded_ratio": 0.0,
+      "safe": true,
+      "score": 83.06057771156001
+    },
+    {
+      "scenario": "S3_narrow_doorway",
+      "algorithm": "baseline_map_bcd",
+      "coverage_ratio": 1.0,
+      "outside_zone_ratio": 0.0,
+      "path_length_m": 40.85,
+      "area_efficiency": 0.5030599755201959,
+      "revisit_ratio": 0.059902200488997526,
+      "planning_ms": 14.43969999672845,
+      "unresolved_ratio": 0.0,
+      "false_excluded_ratio": 0.0,
+      "safe": true,
+      "score": 86.67796638066993
+    },
+    {
+      "scenario": "S3_narrow_doorway",
+      "algorithm": "adaptive_teach_bcd",
+      "coverage_ratio": 1.0,
+      "outside_zone_ratio": 0.0,
+      "path_length_m": 40.85,
+      "area_efficiency": 0.5030599755201959,
+      "revisit_ratio": 0.059902200488997526,
+      "planning_ms": 15.776300002471544,
+      "unresolved_ratio": 0.0,
+      "false_excluded_ratio": 0.0,
+      "safe": true,
+      "score": 86.67796638066993
+    }
+  ],
+  "workflow_checks": [
+    {
+      "scenario": "S0_open_rectangle",
+      "check": "normal full-map baseline versus taught user zone",
+      "baseline_outside_zone_samples": 303,
+      "baseline_outside_zone_ratio": 0.34549600912200684,
+      "interpretation": "workflow suitability only; path length is intentionally not used as a route-algorithm comparison"
+    },
+    {
+      "scenario": "S1_concave_L_zone",
+      "check": "normal full-map baseline versus taught user zone",
+      "baseline_outside_zone_samples": 483,
+      "baseline_outside_zone_ratio": 0.5507411630558723,
+      "interpretation": "workflow suitability only; path length is intentionally not used as a route-algorithm comparison"
+    },
+    {
+      "scenario": "S2_furniture_cells",
+      "check": "normal full-map baseline versus taught user zone",
+      "baseline_outside_zone_samples": 501,
+      "baseline_outside_zone_ratio": 0.36489439184268024,
+      "interpretation": "workflow suitability only; path length is intentionally not used as a route-algorithm comparison"
+    },
+    {
+      "scenario": "S3_narrow_doorway",
+      "check": "normal full-map baseline versus taught user zone",
+      "baseline_outside_zone_samples": 296,
+      "baseline_outside_zone_ratio": 0.2813688212927757,
+      "interpretation": "workflow suitability only; path length is intentionally not used as a route-algorithm comparison"
+    },
+    {
+      "scenario": "S3_narrow_doorway",
+      "check": "temporary obstacle denominator and revisit",
+      "denominator_preserved": true,
+      "blocked_phase_unresolved_cells": 999,
+      "final_unresolved_ratio": 0.0,
+      "passed": true
+    },
+    {
+      "scenario": "S2_furniture_cells",
+      "check": "post-inspection stroke depth controls reclean time",
+      "light_passes": 1,
+      "deep_passes": 3,
+      "light_seconds": 20.000000000000004,
+      "deep_seconds": 72.70833333333334,
+      "all_route_samples_inside_safe_zone": true,
+      "passed": true
+    }
+  ],
+  "decision": {
+    "all_route_safety_gates_passed": true,
+    "adaptive_coverage_non_inferior": true,
+    "baseline_mean_score": 88.3429540450704,
+    "adaptive_mean_score": 88.3429540450704,
+    "relative_score_improvement": 0.0,
+    "replace_baseline_route_engine": false,
+    "decision": "Use AdaptiveTeachClean as an optional teach-boundary wrapper; retain baseline BCD as its route engine and automatic fallback.",
+    "runtime_name": "AdaptiveTeachClean-Hybrid"
+  }
+}
